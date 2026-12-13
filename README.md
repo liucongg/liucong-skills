@@ -10,6 +10,7 @@
 | [`illustrated-manual-word`](skills/illustrated-manual-word/) | 将技术资料制作成含结构图、原理图和步骤图的可编辑 Word 手册，包含来源核查、图片与 SVG 制作、排版渲染和逐页验收。 |
 | [`liucong-model-eval`](skills/liucong-model-eval/) | 初始化并运行可追溯的多模型同题对照测评，支持内置演示题、自有题库和权威视觉 benchmark 子集；隔离被测进程，保留首轮回答、工具轨迹、产物与验收记录。 |
 | [`painterly-3d2-cinema`](skills/painterly-3d2-cinema/) | 把一句话扩展成三渲二动作短片提示词生产包，覆盖剧情方向、角色、场景、Midjourney V8.1 故事板和 Seedance 视频提示词。只生成提示词，不直接生成图片或视频。这个 Skill 在视频平台的 Agent 上使用，效果更佳。 |
+| [`code-to-video-creative`](skills/code-to-video-creative/) | 为代码生成视频、MG 动画、动态排版和交互演示发想创意、拆解参考、评画风，把需求或改片意见写成可直接交给编程模型的提示词。 |
 | [`gzh-title-strategist`](skills/gzh-title-strategist/) | 分析微信公众号文章，基于文章真实价值、目标读者、事实证据和历史数据生成、改写、批评并排序多风格标题，同时检查标题党、关键词堆砌与时效风险。 |
 | [`llm-wiki-ops`](skills/llm-wiki-ops/) | 在飞书知识库中初始化、绑定和运维 LLM Wiki，支持资料与文章入库、来源标注、词条双链、索引维护、知识查询和健康度体检。 |
 
@@ -239,6 +240,24 @@ $illustrated-manual-word 根据这份产品资料制作一份图解 Word 手册�
 
 Skill 会先核查资料与图片使用权，再制作图文、生成可编辑 `.docx`、实际渲染并逐页检查。`examples/v03/` 提供表带操作与活塞泵样章及离线重建材料；示例的最终科学与逐页验收记录尚未完成，不能直接当作已认证手册。当前只在 macOS 验证过工具链，Linux、Windows 及其他 Agent 宿主需本地测试。详细命令与限制见 [Skill 说明](skills/illustrated-manual-word/README.md)。
 
+## 安装和使用 `code-to-video-creative`
+
+在仓库根目录执行以下命令，将整个 Skill 链接到 Agent 的 Skills 目录。也可以直接复制 `skills/code-to-video-creative/`。
+
+```bash
+export SKILLS_HOME="$HOME/.agents/skills"  # Codex 示例，其他 Agent 请改为对应目录
+mkdir -p "$SKILLS_HOME"
+ln -s "$(pwd)/skills/code-to-video-creative" "$SKILLS_HOME/code-to-video-creative"
+```
+
+提供一个想法、一张风格参考图或已有成片，也可以直接指定要改的片段。
+
+```text
+$code-to-video-creative 我想用一支短片讲清楚机械表上紧发条后，指针为什么没有一下跑到头。帮我写一条可直接发给编程模型的制作提示词，画面像钟表匠的手绘草稿。
+```
+
+Skill 根据需要给出创意方向、画风意见或可直接使用的提示词。动画制作和发布可另行委托。包内有 17 个灵感问题、作品来源和改稿示例，以及可选的本地灵感抽取与提示词检查脚本。脚本使用 Python 3.7 或更新版本，无需第三方依赖。详见 [Skill 说明](skills/code-to-video-creative/README.md)。
+
 ## 更新
 
 软链接安装时，只需更新仓库：
@@ -273,4 +292,4 @@ skills/
 
 ## License
 
-仓库默认采用 [Apache License 2.0](LICENSE)。`illustrated-manual-word` 的自有代码和方法按其目录内的 [MIT License](skills/illustrated-manual-word/LICENSE) 发布；随附 Anatomy 绘图库保留自己的 [MIT 许可证和来源记录](skills/illustrated-manual-word/assets/vendor/anatomy/)。第三方图片及品牌素材不因本仓库许可证而获得再授权。
+仓库默认采用 [Apache License 2.0](LICENSE)。`illustrated-manual-word` 和 `code-to-video-creative` 的自有内容分别按各自目录内的 MIT 许可证发布，见 [illustrated-manual-word 许可](skills/illustrated-manual-word/LICENSE)和 [code-to-video-creative 许可](skills/code-to-video-creative/LICENSE)。随附 Anatomy 绘图库保留自己的 [MIT 许可证和来源记录](skills/illustrated-manual-word/assets/vendor/anatomy/)。第三方图片及品牌素材不因本仓库许可证而获得再授权。
