@@ -1,29 +1,55 @@
-# 为一个具体问题找参考
+# 按创作问题找参考
 
-先想自己卡在哪里，再选一个参照。打开项目页时留意它展示的是动画、制作拆解、插图还是教程。看不见运动时，只讨论图面。借用解决问题的方法，字体、图形、代码与音频要有自己的来源。链接供研究，不要把整张书单塞进提示词。
+[作者与原作目录](../SOURCES.md) · [十七种形式](forms.md) · [小众作品](atlas.md) · [作者怎么取舍](cases.md)
 
-## 小东西缩小后怎么还像真的
+喜欢“像素”可以直接搜像素。只知道“这段看着很累”，也可以从下面的问题进入。每个入口都通向一段试写和原作直链。
 
-- [TH3M · Monumental Stories In Miniature，客户 The Royal Mint](https://th3m.com/royal-mint) 看硬币的静帧和制作分解。斜着看外沿的齿、边缘内侧的一圈亮面，以及币面和底面的明暗差。挡住花纹试试，若只剩一个平圆，先处理厚度。
-- [Crumb · Lucky Break 概念片](https://crumb.tv/work/crumb-lucky-break/) 看冲浪与硬币浪的制作对照。跟一枚正在掉下来的硬币，再看浪底已经安定的币群。想一想哪部分必须动，哪部分只要托住主体。
-- [SomeOne × The Mill · Unzer](https://www.someoneinlondon.com/projects/unzer) 看红色圆片怎样靠侧面、亮边和遮挡分出前后。小图里轮廓往往比花纹有用。
-- [Lee Miller · Trade Republic](https://www.a-leemiller.com/portfolio/trade-republic-motion-design) 看利率示例的设计图。遮住数字周边的标注，还能分清各家利率与对应机构吗？这是核对比较单位的办法。
+## 字已经很好看了，动起来还能多说什么
 
-## 怎样让人看见变化的原因
+想把“等一下”读出三种口气，先试字距。如果把字关掉，只留空白，迟疑能留下多少？
 
-- [3Blue1Brown · GPT](https://www.3blue1brown.com/lessons/gpt/) 读例句和候选词的图，把抽取前的候选与抽取后的句子连起来。模型中的词元可能只是一个字的一部分，简化分块需要让读者知道是示意。
-- [3Blue1Brown · Attention](https://www.3blue1brown.com/lessons/attention/) 比较 mole 在不同上下文中的含义。先有观众能感到的歧义，再需要解释上下文怎样帮忙。仅仅画出几条线很难展示后果。
-- [Jorge Lega · Sand to Silicon](https://www.lega.tv/projects/sand-to-silicon) 客户 Intel，制作 PGP，美术指导和 3D 负责人 Jorge Lega，动态设计 Alain Lores、Steven Guas。观察工序图中哪一层材料一直能认出来，哪些层逐步改变。再对照 [SUMCO 工序图](https://www.sumcosi.com/english/products/process/) 核实拉晶、切片与抛光。后者是工艺资料，可用来纠正画面中的动作。
-- [Neil Halloran · The Fallen of World War II](https://www.neilfilms.com/ww2/) 留意叙事和可停下来探索的数据图各自解决什么问题。碰到观众想自己算的数，可以把这一段变成可以试、可以重来的交互。
+[01 汉字动效](../templates/inspiration.md#01-哪个字先撑不住了) · [18 汉字定格](../references/atlas.md#18-一个字转过来会藏着什么) · [19 声音排字](../references/atlas.md#19-同样两个字能听出谁在犹豫吗) · [20 点阵字叙事](../references/atlas.md#20-一套字能不能讲一个人长大的过程) · [21 负形互动](../references/atlas.md#21-挪走实心的部分还剩什么) · [15 字标档案](../templates/inspiration.md#15-一个名字能带回几个年代)
 
-## 直接看代码做的视频
+## 同样是纸，有的像模型，有的像一下午
 
-- [3Blue1Brown 的文字生成动画源码](https://github.com/3b1b/videos/blob/31f8ffe785e860477a6051fde983c02c7d165bc2/_2024/transformers/generation.py#L209-L325) 把候选词的概率对应到条形宽度，抽样时沿用同一组条形的宽度。画面最有用的地方是机会大小和最终落点用同一个参照。迁移到新题时可以改成票数、材料份数或面积，但单位别变。
-- [注意力动画源码](https://github.com/3b1b/videos/blob/31f8ffe785e860477a6051fde983c02c7d165bc2/_2024/transformers/attention.py) 与 [词元和嵌入动画源码](https://github.com/3b1b/videos/blob/31f8ffe785e860477a6051fde983c02c7d165bc2/_2024/transformers/embedding.py) 把几个概念分别处理。对短片来说，先问观众是否真要学这几个概念。如果只讲续写结果有多种可能，连线、坐标和矩阵大多可以省去。
+想要能折的纸，就找折痕。想要时间过去的感觉，观察落在纸上的光。只借手感时，连纸本身都可以不入画。
 
-## 怎样换场还让人跟得上
+[05 折纸定格](../templates/inspiration.md#05-一张纸展开以后还能认出原来的折痕吗) · [06 木版套印](../templates/inspiration.md#06-哪一层颜色最后才来) · [12 手工拼贴](../templates/inspiration.md#12-纸上的影子能记下多久) · [25 减版油毡](../references/atlas.md#25-同一刀能让人出现也能让人消失吗) · [26 纸上日记](../references/atlas.md#26-一天只添一件东西会留下怎样的城市) · [27 灯箱剪影](../references/atlas.md#27-怎样让一个侧影把戏演完)
 
-- [Ordinary Folk · School of Motion Manifesto](https://www.ordinaryfolk.co/project/school-of-motion-manifesto) 看短预览与过程片段。追踪黄球、台阶和滑行人物在前后画面的运动方向。前一幅怎样为后一幅建立期待？
-- [字由 · 汉字动起来更撩人！](https://www.hellofont.cn/article/229342) 安晴的姐姐整理，作品来自陈俊贤、行行珂。看汉字动态作品中部件与字义的联系。换一个字也完全说得通的表演，通常还没用到这个字最独特的地方。
+## 近看有细节，缩到手机上却糊成一片
 
-最后把借鉴写成一句可以验收的体验。例如“拿走所有解释，我还能指出从硅棒上取下来的那片圆片”。不要复刻品牌画面、素材或整段镜头。
+先挑一处你愿意凑近看的地方。回到原尺寸，带你走过去的是明暗、形状还是一种熟悉的材料？
+
+[02 微距造型](../templates/inspiration.md#02-拿在手里才看得到什么) · [22 缂丝](../references/atlas.md#22-明明没有落笔为什么像一幅画) · [23 针幕侧光](../references/atlas.md#23-黑白之间能藏下多深的空间) · [24 羊毛毡偶与比例](../references/atlas.md#24-袖口能不能变成一座峡谷)
+
+## 别人在看热闹，我想让他看懂刚才那一步
+
+把改变之前的状态找回来，看看能否跟改变以后直接比。需要亲手试才能明白时，交互比多写几行解释更有用。
+
+[09 几何图解](../templates/inspiration.md#09-两幅图里什么在一起变) · [11 拖动反馈](../templates/inspiration.md#11-手还没松开能知道结果吗) · [13 机械剖面](../templates/inspiration.md#13-轮子转起来了还少什么) · [14 尺度穿行](../templates/inspiration.md#14-放大多少次才认不出它) · [29 互动推演](../references/atlas.md#29-选了一次怎么有两种结果) · [33 光信号与因果](../references/atlas.md#33-看不见的系统怎么回应一个人)
+
+## 一段时间过去了，什么东西替它作证
+
+一个星期能压进一张明信片，一夜也可以排成一条长纹。先决定值得留下的痕迹。
+
+[03 手绘数据](../templates/inspiration.md#03-周日了谁头顶还在下雨) · [04 粉笔擦痕](../templates/inspiration.md#04-一条线能陪人走多远) · [08 像素色彩循环](../templates/inspiration.md#08-不挪动轮廓也能看出水在流吗) · [17 狭缝扫描](../templates/inspiration.md#17-怎么把刚才那一刻留在现在)
+
+## 音乐已经很满，画面还要不要跟每一拍
+
+挑一个声音看它先出现还是后出现。拿走它，观众还会不会等它回来？
+
+[07 胶片直绘](../templates/inspiration.md#07-一段音乐能不能自己画画) · [30 刺绣走马盘](../references/atlas.md#30-停下来为什么反倒看见了全部动作) · [31 机械复调](../references/atlas.md#31-几种节奏什么时候碰巧一起停) · [32 文字合唱](../references/atlas.md#32-同一句话能听出多少种距离)
+
+## 很多东西一起动，视线应该跟着谁
+
+先跟一个对象走一阵，再看看群体。步态、碰撞、局部选择，哪一个留下了连续感？
+
+[10 步态与材质](../templates/inspiration.md#10-换了模样还能认出同一个人吗) · [16 群体物理](../templates/inspiration.md#16-很多小东西聚在一起会变成什么) · [28 生成雕塑](../references/atlas.md#28-一点很小的差别能长出什么)
+
+## 自己找到新作品时
+
+从署名找回作者站或工作室发布的项目页。馆藏看藏品号，动画看制作署名，代码看具体文件和所读版本。收藏夹、转载页和搜索结果只帮助找路。若手里只有转述，就等等再写进原作目录。
+
+例如想研究“光怎样表示时间”，可以对读 [12 的拼贴](../templates/inspiration.md#12-纸上的影子能记下多久)和 [23 的针幕](atlas.md#23-黑白之间能藏下多深的空间)。拼贴里的太阳移动，说明拍摄经历了一段时间。针幕里的侧光让针的高度可见。换到自己的题目，那道影子到底在替什么作证？
+
+找原作时可以记一行“谁做的，在哪一页能看到，哪一处支持这句话”。转成给制作方的提示词时，留下和这次创作有关的那一小段即可。

@@ -28,4 +28,4 @@
 
 喜欢哪一条，取决于原来让你停住的是什么。想写暧昧，第一条里的两句闲话就有用。想做互动，第三条连“删掉一段话”都能成为体验的一部分。要是对方已经说喜欢第四条，就别再给那三个点配一段爱情故事。
 
-这些是本项目另写的提案。把动作交给读者的想法，可对照 [Nicky Case 的交互创作笔记](https://blog.ncase.me/explorable-explanations/)。想看作者如何挑一个方向往下做，读[花叔的样片记录](https://github.com/alchaincyf/huashu-motion/blob/main/README.zh-CN.md)里的 Grok Bot 一节。
+这些提案由本项目撰写。想研究互动，读[Nicky Case 的创作笔记](https://blog.ncase.me/explorable-explanations/)。想试字距与停顿，查[GK Graphics、木村雅彦 · ことばのかたち](https://www.gk-design.co.jp/GK_Report/GKReport_30.pdf#page=22)。

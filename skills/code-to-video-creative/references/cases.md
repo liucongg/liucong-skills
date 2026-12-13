@@ -1,67 +1,51 @@
-# 作者在哪儿改了主意？
+# 作者怎么做取舍
 
-一份成片说明里，所有选择都显得很自然。翻到早几版，会发现有的东西是后来才想到的，有的则费了很大劲才拿掉。下面每节先讲能从原作核对的事，再试着往别的题材上借。引用框是本项目新写的委托，和原作者的原话分开。
+下面把原作里能查到的做法和新写的例子分开读。想找自己的讲法，可以先看作品，在读试写之前停一停。
 
-## 同一间屋子，为什么不能搬走
+## 同是纸，想带走的是哪一点
 
-花叔把不同画法放在[同一个房间里做对照](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/README.zh-CN.md#L76-L82)。景物不变，读者才好比较画法。再看他的[跨场景笔记](https://github.com/alchaincyf/huashu-art-motion/blob/ca7faa69ef7fd4e811a097ed4363d04810767157/references/15-%E8%B7%A8%E5%9C%BA%E6%99%AF%E9%A3%8E%E6%A0%BC%E6%8F%90%E7%82%BC.md)，到了新作品，房间恰好是最先可以放下的东西。
+[Papersmith、Peter Sluszka、Hornet · Special K – The Box](https://papersmith.co/special-k) 的美术指导花了很长时间试折。纸弯到哪儿，决定了它能做什么动作。再看 [Ignacio Osorio · Geometrip](https://ignacioosorio.work/geometrip/) 的制作记录。原先精确的数字动画变成了 260 张手工拼贴，拍摄时，照在纸上的日光也走了一段路。
 
-[xikhar 的纸艺画廊](https://github.com/xikhar/papercraft/blob/30e9aaff8aa244e2237f3ea8921952dcd2e8cda8/skills/papercraft/references/gallery.md#L58-L120)反过来做。世界换了，纸还能认出来。暖阳下影子偏棕，雪面上的影子偏蓝紫。要是把其中一张配色表抄给下一幅，反倒丢掉了“纸会接住周围的光”这件事。
+假如题目都是“给一家旧书店拍一条搬家短片”，这两种观察会把作品带向不同的地方。
 
-> 给这期音乐节做一张有折纸感的动态海报。特别想要那种纸折过来，背光的一面还能映出旁边那张纸颜色的感觉。字和图案用这届的。
+**借折痕**
 
-## 嫌封面太满，为什么最后还得换一支笔
+> 书店要搬家。想把店里那几排书架做成一张可以折起来的纸。卷尺一收，整家店刚好折成一本书，能塞进老板外套的大口袋。
 
-[acking-you 的《不重逢》](https://github.com/acking-you/atelier/blob/9a8306f7fdbb72f6f8a83ed63af288afba8afa80/bo/DESIGN.md#L191-L200)记了两次修正。相册封面先卸下了小幅油画、纸签、皮角等装饰，留下素布和烫印。接着又发现，适合画桌面的宽笔触会把书页上的纹样吃掉。画到纸页时，换了更细的笔。
+**借日光**
 
-“元素太多”和“细节糊在一起”缩小了看很像，动手改却是两件事。想保住一幅织物图的繁复感，可以先试着换一换远近两种看法。
+> 早上，橱窗在书脊上投下一块方方的亮光。太阳慢慢移过去，照到了书后面的墙。想让人看着这块光走完一天，才意识到最后一车书也搬走了。
 
-> 我喜欢它密，想保住近看时才冒出来的细丝。现在缩到手机上，花瓣和底子连成一片了。能让这两层先分开吗？
+第一条能从折纸里长出一个玩笑，第二条甚至用不着画纸。若只想给书店的海报借印刷手感，翻[画风这一页](art-direction.md)就够了。
 
-## 寻常的一张沙发，怎么知道时间过去了
+## 一件作品里，有两只钟
 
-[《好想爱这个世界啊》的粉笔分镜](https://github.com/acking-you/atelier/blob/9a8306f7fdbb72f6f8a83ed63af288afba8afa80/hx/STORYBOARD.md#L9-L22)里，开头和结尾的人蜷在同一个地方。画里的线团从压在头顶的一团，变成了系在扶手上的一小团。结尾还找得到它，前后的差别也就有了分量。
+[Jussi Ängeslevä、Ross Cooper · Last Clock](https://angesleva.iki.fi/art/last-clock/) 的时针、分针和秒针扫过同一处，留下长短不同的影像。[Tom Johnson、Martin Riches，控制与软件 Manfred Fox · Knock on Wood](https://martinriches.de/knockmore4.html) 里五组乐器各有自己的循环。前者让人同时看到几段不同长度的过去，后者让人等着几种声音偶然撞到一起。
 
-从分镜里能借的是观众的记忆。人刚刚看过的东西，隔了一会儿再出现，一个小变化也很显眼。
+写“等电梯”时，可以想到按键旁的楼层数。换一种计时方法也许更好玩。
 
-> 做支关于第一次独居的短片。搬来那天，冰箱门上贴着房东留下的维修电话。后来电话还在，找它却得把好多张冰箱贴挪开。
+> 想拍一个外卖员和一袋冰激凌等电梯。屏幕上每降一层，袋子底下就多一滴水。最想看到的，是他抬起手把袋子托住的那一下。
 
-## 先写到哪儿，哪一句留到看片以后
+## 该让人动手时，手里要有个决定
 
-[花叔公开的几组需求](https://github.com/alchaincyf/huashu-motion/blob/eae3d7ff7195b03eba2c386e9c5f163696abc28e/README.zh-CN.md#L80-L150)长短相差很大。一组在开工前就知道要给哪些人看、要说清哪些区别。另一组到了看到开场以后，才有了把注意力收回打字动作的意见。把第二组的反馈倒填成第一条提示词，会让读者以为作者开头就预见了一切。
+[Nicky Case 的交互创作笔记](https://blog.ncase.me/explorable-explanations/)讨论了哪些东西值得让读者动手试。对照[《信任的进化》](https://ncase.me/trust/)和[第一局的源文件](https://github.com/ncase/trust/blob/6ec45d73befdb922bd40654dd1c1c903a953562f/js/slides/1_Slides_OneOff.js#L37-L115)，玩家做过的选择被保留了。另一方的决定换了，眼前的结果也跟着变了。
 
-[neondragony 在原帖里](https://www.reddit.com/r/ClaudeAI/comments/1xt3m47/fable_52_maxed_its_usage_to_make_this_video/)说自己参与了多轮看片。作者贴出的模型复盘里，曾经把许多主意叠在一起，结果反而更差。回到最初那个笑点，已经有足够的戏可做。
+再看[Amit Patel 的制作记录](https://www.redblobgames.com/pathfinding/a-star/making-of.html)。他做到一半才发现需要退回某一步，后来又想把两种算法放在同一张图上比较。这些想法在[成品教程](https://www.redblobgames.com/pathfinding/a-star/introduction.html)里都能找到。
 
-> 做支发布片。团队花了半年，老用户一打开，最熟悉的那个按钮居然没了。以前每周五都得按它核对一次账单，现在核对结果自己来了。
+> 做个“赶得上末班车吗”的小网页。让我自己挑出门时间，也让我回去把那一场红灯算进去。两趟路都留着，我想知道究竟差在哪个路口。
 
-## 同一个选择，换个结果给你看
+## 观众需要再看一次的地方在哪里
 
-Nicky Case 在[创作笔记](https://blog.ncase.me/explorable-explanations/)里谈到读者能动手试什么。顺着[《信任的进化》](https://ncase.me/trust/)读到[第一局源码](https://github.com/ncase/trust/blob/6ec45d73befdb922bd40654dd1c1c903a953562f/js/slides/1_Slides_OneOff.js#L37-L115)，玩家先选一次，程序记住这个决定。接着分别算给你看，对手做出两种选择时，你刚才的决定各有什么结果。
+[3Blue1Brown 的生成课程](https://www.3blue1brown.com/lessons/gpt/)展示了怎样根据前文继续预测。对照[制作这段动画的代码](https://github.com/3b1b/videos/blob/31f8ffe785e860477a6051fde983c02c7d165bc2/_2024/transformers/generation.py#L209-L325)，显示概率时条形随概率变宽，随机高亮时又用条宽来算权重。条形越长，越有机会被选中。把这两件事用同一组数连起来，观众才知道刚才的长短意味着什么。
 
-把它借到代码演示里，观众亲自做过的选择就是现成的参照。录成视频时，即使没有按钮，也可以让人有机会猜一次。
+在“同一句话问两遍”里，观众需要看清两次起点相同。在“整句是怎样长出来的”里，刚写出的那块字恰恰改变了下一次的起点。两个题目可以有完全不同的美术，也不必用同样的转盘。见[两种委托](../examples/briefs.md)。
 
-> 想做个能试的拼车小演示。出发地和目的地我都挑好了。我愿意多等一会儿，刚才那趟车有可能便宜多少？用我们提供的同一组行程和报价来演。
+> 我问“猫为什么喜欢盒子？”，回答先接上了“因为”。我想在这儿看清两件事。刚才问的是原因，所以这个词接得通。接下来，模型要把刚写出的“因为”也读进去，再算下一块写什么。
 
-## 讲一块表，齿轮转起来了还缺什么
+## 图好看了，工序还缺一格
 
-[Bartosz Ciechanowski 的机械表长文](https://ciechanow.ski/mechanical-watch/)让人先看到轮系能让秒针转上好多圈。可它转得多快，眼下还控制不住。读到这儿才有了看擒纵机构的理由。可以对照本包的[机械表写法](../examples/watch-sketchbook.md)。
+[《Sand to Silicon》的项目页](https://www.lega.tv/projects/sand-to-silicon)能查到美术指导 Jorge Lega 的画面与制作分工。原料怎样变成圆片，另看[SUMCO 的制造流程](https://www.sumcosi.com/english/products/process/)。两条资料分别解决画面和事实问题。
 
-同样的办法可以拿来讲压缩。先让人承认文件确实小了，再把“到底丢了什么”留给那块本来能读清的字。
+> 我跟得上那根圆柱是怎么长出来的。下一眼它就变成好几张圆片了。想让我看清第一片是从哪里切下来的，再去看它怎么被磨亮。
 
-> 想讲一张照片发出去怎么就糊了。全图看着都挺好，朋友问我店在哪儿，我放大照片才发现招牌上的电话读不出了。用同一张图的原件和压缩件，看看变化到底出在哪里。
-
-## 刚才那一步，我想往回看
-
-[Amit Patel 写 A* 教程的过程](https://www.redblobgames.com/pathfinding/a-star/making-of.html)里，先有一幅搜索过程图。做到一半，他想退回去看某一步。写到后面又需要在同一张地图上比较两种算法。[成品](https://www.redblobgames.com/pathfinding/a-star/introduction.html)里的操作可以回到这些具体的疑问里去理解。
-
-[3Blue1Brown 的示例程序](https://github.com/3b1b/videos/blob/31f8ffe785e860477a6051fde983c02c7d165bc2/_2024/transformers/generation.py#L209-L325)则让概率条的宽度参与抽样动画。两个项目都值得看代码。哪部分数据留在了下一步，往往比转场本身更能解释人为什么跟得上。
-
-> 我想让人看完第二次续写，还能回头指着第一遍说，鲸群当时就在候选里，只是没抽中。
-
-## 音乐里已经有了动作
-
-[chrisBhappy 讲跑步短片的原帖](https://www.reddit.com/r/ClaudeCode/comments/1xdnlm3/opus_55_animated_this_music_video_frame_by_frame/)里，起跳和落地各自对着音乐中的时刻。中间怎么跑，由程序按距离和步幅算出来。借到另一段音乐里，也许只需要点出一个舍不得错过的落点。
-
-> 合唱进来前能听到大家一起吸了口气。那一下也算在歌里，我想把它留下。
-
-[更多开放问法](../templates/inspiration.md) · [作品和代码](study.md) · [来源与署名](../SOURCES.md)
+[按问题查作品](study.md) · [按作者查来源](../SOURCES.md)

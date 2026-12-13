@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline reader for prompts written in templates/inspiration.md. No web requests."""
+"""Browse original briefs and primary references offline."""
 import argparse
 import json
 import os
@@ -8,19 +8,32 @@ import re
 import sys
 from pathlib import Path
 
-CARDS = Path(__file__).resolve().parent.parent / "templates" / "inspiration.md"
+ROOT = Path(__file__).resolve().parent.parent
+SHELVES = {"main": ROOT / "templates/inspiration.md", "atlas": ROOT / "references/atlas.md"}
 
-def read_cards():
+
+def read_cards(collection="main"):
     result = []
-    for part in CARDS.read_text(encoding="utf-8").split("\n## ")[1:]:
-        lines = [s.strip() for s in part.splitlines() if s.strip()]
-        number, question = lines[0].split(" ", 1)
-        match = re.fullmatch(r"\[(.+?)\]\((https://[^\s)]+)\)", lines[3])
-        if not (number.isdigit() and lines[1].startswith("> ") and match):
-            raise ValueError("请检查灵感页的条目 " + number)
-        result.append(dict(id=number, question=question, example=lines[1][2:],
-                           note=lines[2], source=match[1], url=match[2]))
+    seen = set()
+    for shelf, path in SHELVES.items():
+        if collection not in (shelf, "all"):
+            continue
+        for part in path.read_text(encoding="utf-8").split("\n## ")[1:]:
+            lines = [s.strip() for s in part.splitlines() if s.strip()]
+            if len(lines) != 4:
+                raise ValueError(f"{path.name} 中有条目缺少标题、例句、笔记或出处")
+            heading = re.fullmatch(r"(\d{2}) (.+)", lines[0])
+            source = re.fullmatch(r"\[(.+?)\]\((https://[^\s)]+)\)", lines[3])
+            if not heading or not lines[1].startswith("> ") or not source:
+                raise ValueError(f"请检查 {path.name} 中的 {lines[0]}")
+            number, question = heading.groups()
+            if number in seen:
+                raise ValueError("编号重复 " + number)
+            seen.add(number)
+            result.append(dict(id=number, question=question, example=lines[1][2:],
+                               note=lines[2].replace("**", ""), source=source[1], url=source[2]))
     return result
+
 
 def history():
     name = os.environ.get('CTV_HISTORY')
@@ -41,6 +54,9 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     for action in ('roll','find','list'):
         a = sub.add_parser(action)
+        a.add_argument('--collection', choices=('main', 'atlas', 'all'),
+                       default='all' if action == 'find' else 'main',
+                       help='main 常见方向，atlas 小众作品，all 全部')
         if action == 'roll':
             a.add_argument('-n', type=int, default=3)
             a.add_argument('--seed', type=int)
@@ -55,7 +71,7 @@ def main():
     h = sub.add_parser('history')
     h.add_argument('-n',type=int,default=12)
     args = ap.parse_args()
-    items = read_cards()
+    items = read_cards(getattr(args, 'collection', 'all'))
     if getattr(args,'n',1) < 1:
         ap.error('数量应为正整数')
     if args.cmd=='log':
@@ -90,8 +106,8 @@ def main():
         return
     for c in items:
         print(c['id'],c['question']+'？')
-        if args.full:print('  '+c['example']+'\n  '+c['note'])
-        if args.cmd!='list' or args.full: print('  '+c['source']+'  '+c['url']+'\n')
+        if args.full:print('  试写　'+c['example']+'\n  原作　'+c['note'])
+        if args.cmd!='list' or args.full: print('  出处　'+c['source']+'  '+c['url']+'\n')
 
 if __name__=='__main__':
     main()

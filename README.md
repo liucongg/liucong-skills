@@ -256,7 +256,9 @@ ln -s "$(pwd)/skills/code-to-video-creative" "$SKILLS_HOME/code-to-video-creativ
 $code-to-video-creative 我想用一支短片讲清楚机械表上紧发条后，指针为什么没有一下跑到头。帮我写一条可直接发给编程模型的制作提示词，画面像钟表匠的手绘草稿。
 ```
 
-Skill 根据需要给出创意方向、画风意见或可直接使用的提示词。动画制作和发布可另行委托。包内有 17 个灵感问题、作品来源和改稿示例，以及可选的本地灵感抽取与提示词检查脚本。脚本使用 Python 3.7 或更新版本，无需第三方依赖。详见 [Skill 说明](skills/code-to-video-creative/README.md)。
+Skill 根据需要给出创意方向、画风意见或可直接使用的提示词。动画制作和发布可另行委托。v3 参考库包含 17 个常见方向和 16 个小众做法，每例都附原作或制作记录。可从创作问题查找作品，也可按编号回查作者、出处和原页的阅读位置。[按问题找作品](skills/code-to-video-creative/references/study.md) · [作品与出处](skills/code-to-video-creative/SOURCES.md)
+
+本地灵感脚本支持跨目录搜索和随机抽取，例如在 Skill 目录下运行 `python3 scripts/dice.py find 针幕 --full` 或 `python3 scripts/dice.py roll --collection atlas --full`。灵感脚本和提示词检查器均为可选工具，使用 Python 3.7 或更新版本，无需第三方依赖。[Skill 说明](skills/code-to-video-creative/README.md)
 
 ## 更新
 

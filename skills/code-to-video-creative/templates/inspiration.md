@@ -1,141 +1,143 @@
-# 翻到哪一句，想动手了？
+# 17 个灵感问题
 
-有时一句观察比整套分镜更好用。可以只带走一个问题，也可以什么都不用。每段引文区都是本包为说明思路另写的委托片段。下方链接是可回看的作品、作者记录或技术示例。例句里的题材不属于链接作者。
+想从别处找灵感，试着跳过题材去看动作。比如一枚纪念章和一条街都可以聊“哪里留下了使用的痕迹”。
 
-## 01 写一个词，能不能让人读出语气
+每条先写本项目另想的题目，接着写原作里可以查证的做法。喜欢哪一点就取哪一点。
 
-> 同样是“好”，我想让人一眼读出哪句是真的开心，哪句是想快点结束聊天。
+[按创作问题找](../references/study.md) · [按作者和作品找](../SOURCES.md)
 
-看字的重心、间距和顿挫如何改变一句话的语气。汉字动效可以先从它原本的字形想起。
+## 01 哪个字先撑不住了
 
-[安晴的姐姐整理 · 陈俊贤、行行珂的动态汉字](https://www.hellofont.cn/article/229342)
+> 给“我一点都不困。”做一条动态字标。前面几个字还在硬撑，轮到“困”，里头那个“木”已经靠着门框睡着了。
 
-## 02 有什么细节是拿到手以后才会发现的
+**汉字动效**　何庭安从汉字的笔画、重心和结构出发做动态实验。
 
-> 这枚纪念章，正面照已经拍得很好看了。我最喜欢的却是拿指肚在它边上慢慢蹭过一圈。
+[何庭安 · Motion Type Project](https://tinganho.info/motion-type-project)
 
-缩小以后，材质还剩下多少？可以把细节和外轮廓分开看。
+## 02 拿在手里才看得到什么
 
-[TH3M · The Royal Mint](https://th3m.com/royal-mint)
+> 拍一枚爷爷总拿在手里搓的纪念章。正面图案还在，背面那行小字，只剩他拇指够不着的地方读得清。
 
-## 03 哪个数字让你改了主意
+**微距造型**　TH3M 为英国皇家铸币局制作三维微缩场景，项目页保留了制作分解。
 
-> 大家都记得最后谁排第一。我更好奇，哪一刻开始，原来稳居第一的人再也没追上来？
+[TH3M · Monumental Stories in Miniature](https://th3m.com/royal-mint)
 
-试着只跟一个名字看一遍。你是靠位置、文字还是颜色认出它的？
+## 03 周日了谁头顶还在下雨
 
-[D3 · Bar Chart Race](https://observablehq.com/@d3/bar-chart-race)
+> 把我这一周借出去的伞画出来。借走一把就落一场小雨，还回来一把就停一场。到周日，想看看谁头顶还在下。
 
-## 04 上一笔能留下点什么
+**手绘数据**　两位作者每周记录一种日常数据。明信片正面是手绘图，背面给出读图方法。
 
-> 每次回忆起那天，记得的细节都不太一样。想留住那种一边想、一边改口的感觉。
+[Giorgia Lupi、Stefanie Posavec · Dear Data](https://www.dear-data.com/theproject)
 
-看看作者如何让画面回应录音里的细微变化。想法也可以来自一件没画完的东西。
+## 04 一条线能陪人走多远
 
-[acking-you · 粉笔电影分镜](https://github.com/acking-you/atelier/blob/main/hx/STORYBOARD.md)
+> 想做条讲身高的短片。小时候我爸每年都在门框上划一横。搬家那天，那根门框第一次横着从我面前过。
 
-## 05 你喜欢的是纸，还是纸上的故事
+**粉笔擦痕**　分镜让地面线先后充当踢脚线、路沿和地平线，擦掉的笔画会留下渐淡的痕迹。
 
-> 很喜欢纸被弯过一次以后，就算铺平了，也还留着那道光。
+[acking-you · 《好想爱这个世界啊》分镜](https://github.com/acking-you/atelier/blob/9a8306f7fdbb72f6f8a83ed63af288afba8afa80/hx/STORYBOARD.md#L32-L54)
 
-换一个世界，材料还能被认出来吗？看看不同光线下的折面。
+## 05 一张纸展开以后还能认出原来的折痕吗
 
-[xikhar · Papercraft 画廊](https://github.com/xikhar/papercraft/blob/main/skills/papercraft/references/gallery.md)
+> 用一张旧地图讲末班车。白天，折痕是两条街。夜里车开过去，街道沿着原来的折痕一条条合上。
 
-## 06 远看和近看，想让人各发现什么
+**折纸定格**　美术指导把传统折法和反复试折找到的新折法放进同一支定格片。
 
-> 小时候在外婆家的挂历上看了整整一个月的山，撕掉那一页才发现山脚下还有人在赶路。
+[Papersmith、Peter Sluszka、Hornet · Special K – The Box](https://papersmith.co/special-k)
 
-先把画缩小，再回到原作看线的粗细和疏密。留意画面最小的那个远景为何仍然看得见。
+## 06 哪一层颜色最后才来
 
-[葛饰北斋 · 大都会艺术博物馆藏版画](https://www.metmuseum.org/art/collection/search/56353)
+> 给一座清晨的菜市场做片头。摊棚、秤和招牌都印齐了，独独少了红。等卖番茄的车一来，天才算亮。
 
-## 07 哪段声音值得重听
+**木版套印**　工坊以自己的复刻版展示套印顺序。深蓝轮廓先落下，船、天和浪的几层颜色陆续补齐。
 
-> 最抓我的是副歌前面空出来的那一下。光听我就知道，接下来要有事情发生了。
+[アダチ版画研究所 · 《神奈川冲浪里》复刻过程](https://www.adachi-hanga.com/hokusai/page/know_18)
 
-看看音乐怎样给动作找到落点。声音如果消失，期待还在吗？
+## 07 一段音乐能不能自己画画
 
-[chrisBhappy · 动画与音乐同步的制作记录](https://www.reddit.com/r/ClaudeCode/comments/1xdnlm3/opus_55_animated_this_music_video_frame_by_frame/)
+> 把雨打在铁皮棚上的声音画出来。第一阵只听得出一滴一滴，后来下得太急，整张画都湿了。
 
-## 08 同一套颜色，能有多少种天气
+**胶片直绘**　两位作者把颜色和形状直接画在胶片上，用抽象动画回应爵士乐。
 
-> 我想试试老游戏那种明明颜色没几个，却一眼就知道空气是冷是热的感觉。
+[Evelyn Lambart、Norman McLaren · Begone Dull Care](https://www.nfb.ca/film/begone_dull_care/)
 
-同一页里有不同人的像素作品。对比暗面占多少、最亮的颜色留给了哪里。
+## 08 不挪动轮廓也能看出水在流吗
 
-[Lospec 收录 · Lexaloffle 的 PICO-8 色板与作者作品](https://lospec.com/palette-list/pico-8)
+> 想画一间停电的老理发店。卷帘门、镜子和椅子都安安静静。隔壁车灯开过去，墙上那片鱼缸的水光游了一圈。
 
-## 09 两幅图讲的是同一件事吗
+**像素色彩循环**　开发者解释如何循环调色板中的颜色，让单张像素图里的雨、云和水流动起来。原画来自 Mark J. Ferrari。
 
-> 公式我会背，可一边的点在转，另一边的线为什么会上下起伏？我想第一次自己看出来。
+[Mark J. Ferrari、Effect Games · Old School Color Cycling with HTML5](https://www.effectgames.com/effect/article-Old_School_Color_Cycling_with_HTML5.html)
 
-在画廊内找 SineCurveUnitCircle。想想怎样才认得出两幅图里的同一个量。
+## 09 两幅图里什么在一起变
 
-[heejin_park · Manim Community 示例库](https://docs.manim.community/en/stable/examples.html)
+> 做一段摩天轮的小动画。我坐在红色车厢里，朋友每隔一会儿就在往前走的纸带上点一下，记我离地有多高。转完一圈，他纸上画出来的怎么会是一道波浪？
 
-## 10 一个动作够不够让人看出性格
+**几何图解**　示例把圆周上的运动和正弦曲线放在一起，让同一个高度在两处都能找到。
 
-> 他说友谊第一。裁判把哨子送到嘴边的时候，他已经偷偷往前挪了半个脚掌。
+[heejin_park、Manim Community · SineCurveUnitCircle](https://docs.manim.community/en/stable/examples.html#sinecurveunitcircle)
 
-看动作发生前的准备和发生后的反应。借它的时间感，主角可以完全不同。
+## 10 换了模样还能认出同一个人吗
 
-[Ordinary Folk · School of Motion Manifesto](https://www.ordinaryfolk.co/project/school-of-motion-manifesto)
+> 做一段回家路上的动画。穿校服、穿西装、拄着拐杖，走过门口那条裂缝时，右脚总要多跨半步。
 
-## 11 操作还没结束，人已经知道会怎样了吗
+**步态与材质**　行走的身形一直在变化，作者用石、水、火等材质表达情绪的起伏。
 
-> 我最喜欢的是手还没松开，就知道这次会不会被删掉，还有机会反悔。
+[Universal Everything · Transfiguration (2020)](https://www.universaleverything.com/art/transfiguration-2020)
 
-试着拖到中间停一停。交互反馈究竟是从哪一刻开始有用的？
+## 11 手还没松开能知道结果吗
 
-[Matt Perry · Motion 拖动示例](https://motion.dev/examples/js-use-transform)
+> 做个能试的书签。手往下一拖，看看今晚读到哪儿才能把这章读完。想反悔，手指退回来，刚才划出的那一段也跟着退。
 
-## 12 假如先别粘死呢
+**拖动反馈**　示例把拖动的量连到一条路径已经画出的长度。
 
-> 我想要试着把颜色挪来挪去的轻松劲儿，像构图还没想好就已经很好看了。
+[Motion · Value transform & path drawing](https://motion.dev/examples/js-use-transform)
 
-读读剪下的彩纸是怎样在固定前反复移动的。也许草稿本身就有值得留下的东西。
+## 12 纸上的影子能记下多久
 
-[MoMA · 马蒂斯剪纸过程](https://www.moma.org/interactives/exhibitions/2014/matisse/the-cut-outs.html)
+> 给一封一直没寄出的信做片头。信里写了三遍“早上好”，桌上的日光却已经绕到信纸另一边了。
 
-## 13 藏在里面的东西，怎样让人认出来
+**手工拼贴**　作者将数字动画做成 260 张手工拼贴，拍摄时把自然光和阴影的移动也留进了片子。
 
-> 外面看着严丝合缝，里面其实一直在动。我好奇它俩离得这么近，怎么没碰上？
+[Ignacio Osorio · Geometrip](https://ignacioosorio.work/geometrip/)
 
-试试在剖开的截面里找外轮廓。观察哪一处明暗让人看清空隙。
+## 13 轮子转起来了还少什么
 
-[three.js · Clipping stencil](https://threejs.org/examples/webgl_clipping_stencil.html)
+> 我给表上满了发条，手早就松开了。到底是谁拦着那股劲儿，没让指针一口气跑到底？
 
-## 14 什么时候突然觉得自己很小
+**机械剖面**　齿轮解决了转速比例的问题，发条释放能量的速度仍需要调节。作者接着引入擒纵机构。
 
-> 我知道这个数字有很多个零，可它到底有多大？想找一个把我自己也算进去的讲法。
+[Bartosz Ciechanowski · Mechanical Watch](https://ciechanow.ski/mechanical-watch/)
 
-看尺度改变后，刚刚熟悉的东西还能认到哪一步。原作的节奏属于它自己的题目。
+## 14 放大多少次才认不出它
 
-[Charles 与 Ray Eames · Powers of Ten](https://www.eamesoffice.com/the-work/powers-of-ten/)
+> 用一次降落讲城市有多大。先找整座城，再找外婆住的街，最后找到厨房窗台上那盆她说快要开花的葱。
 
-## 15 同一个地方，过了这些年还剩什么
+**尺度穿行**　影片在宇宙尺度和人体细胞里的原子尺度之间穿行。
 
-> 回家路上每家店都换了，只有我小时候觉得特别远的那一段，现在几步就到了。
+[Eva Szasz · Cosmic Zoom](https://www.nfb.ca/film/cosmic_zoom/)
 
-翻版本记录，看一幅重要的旧画面怎么被重新找回来。真实旧素材里，有没有一个人现在仍会认出的细节？
+## 15 一个名字能带回几个年代
 
-[acking-you · 《不重逢》制作记录](https://github.com/acking-you/atelier/blob/main/bo/DESIGN.md)
+> 给老车站的纪念展做动态标题。同一个站名，我爸认识的是搪瓷牌上的字，我认识的是车票上的字，孩子认识的是手机上的字。
 
-## 16 一大堆和其中一个，各自有什么意思
+**字标档案**　工作室从球队历年的标志和字体中取材，让数字 50 在运动中呈现不同时期的字形。
 
-> 数量我已经知道了。更好奇的是，这么大一堆东西刚安静下来，为什么偏偏还有一个没停？
+[Studio Dumbar/DEPT® · Utah Jazz 50](https://studiodumbar.com/work/utah-jazz-50)
 
-可以跟着单个物件看，再看整群。哪一种看法更能感到重量？
+## 16 很多小东西聚在一起会变成什么
 
-[Crumb · Lucky Break 制作对照](https://crumb.tv/work/crumb-lucky-break/)
+> 做一条关于散场的短片。满场的翻椅从远处往近处一排排弹回去，听起来像退潮。最后还有两把椅子没响。
 
-## 17 哪一件事值得一口气看完
+**群体物理**　工作室让一大群硬币形成可以冲浪的波浪，制作记录谈到大量刚体模拟的难处。
 
-> 想跟着一笔字走到底。走到落款才发现，写字的人中途换过好几次。
+[Crumb · Lucky Break](https://crumb.tv/work/crumb-lucky-break/)
 
-在同一张深色纸上画完又擦，前一次留下的痕迹会进入下一幅画。换个题材，什么东西能从头陪到尾？
+## 17 怎么把刚才那一刻留在现在
 
-[acking-you · 粉笔短片的纸与线](https://github.com/acking-you/atelier/blob/9a8306f7fdbb72f6f8a83ed63af288afba8afa80/hx/STORYBOARD.md#L32-L55)
+> 想把站台一整晚织成一条围巾。每一刻只取站台同一处的一条细缝，车窗过去时织出花纹，末班车走后，剩下好长一段素色。
 
-[项目与出处](../SOURCES.md) · [几位作者的具体做法](../references/cases.md)
+**狭缝扫描**　秒、分、时各在一圈上扫过，指针途经的地方留下不同时间尺度的视频痕迹。
+
+[Jussi Ängeslevä、Ross Cooper · Last Clock](https://angesleva.iki.fi/art/last-clock/)
